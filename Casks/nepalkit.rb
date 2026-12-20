@@ -1,6 +1,6 @@
 cask "nepalkit" do
-  version "1.8.1"
-  sha256 "cd2d03eb00c66e4986e56ee0c2bbde568f380cab65bed2cbc0d1663fae65546a"
+  version "2.0.0"
+  sha256 "159c53a59e2607f13d314242a835f770914c5fde29b07716236feaed2c584773"
 
   url "https://github.com/dibas-np/NepalKit/releases/download/v#{version}/NepalKit.dmg"
   name "NepalKit"
