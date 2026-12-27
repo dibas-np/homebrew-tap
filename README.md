@@ -1,12 +1,14 @@
 # homebrew-tap
 
-Homebrew cask for [NepalKit](https://github.com/dibas-np/NepalKit), the macOS
-menu-bar utility for Bikram Sambat dates and Nepal Time.
+Homebrew casks for [NepalKit](https://github.com/dibas-np/NepalKit), the macOS
+menu-bar utility for Bikram Sambat dates and Nepal Time, and for
+[Jugular](https://github.com/dibas-np/jugular), a window switcher.
 
 ## Install
 
 ```
 brew install --cask dibas-np/tap/nepalkit
+brew install --cask dibas-np/tap/jugular
 ```
 
 Use that fully qualified form rather than `brew tap` followed by
