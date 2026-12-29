@@ -1,6 +1,6 @@
 cask "jugular" do
-  version "0.1.0"
-  sha256 "d992afa957044ff391d26693250ad0f54cd8648160a982430cbf2a352854f149"
+  version "0.1.1"
+  sha256 "e8dba452d84062818e07fd32dd6f8c0ebdefe15e53c4d16032f1b5eb37c26581"
 
   url "https://github.com/dibas-np/jugular/releases/download/v#{version}/Jugular.dmg"
   name "Jugular"
